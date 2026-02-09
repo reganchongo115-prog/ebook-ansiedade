@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ansiedade Sob Controle</title>
+
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Arial, sans-serif; background: #f4f7f8; color: #333; line-height: 1.6; }
+
+/* HEADER */
+header { background: #4A90E2; color: #fff; padding: 35px 15px; text-align: center; }
+header h1 { font-size: 1.9em; margin-bottom: 8px; }
+header p { font-size: 1em; }
+
+/* CONTAINER */
+.container { max-width: 100%; margin: 20px auto; padding: 0 15px; text-align: center; }
+
+/* CONTADOR */
+.countdown { background: #FF6A00; color: white; padding: 15px; border-radius: 12px; font-size: 1.2em; margin-bottom: 20px; font-weight: bold; }
+
+/* VSL */
+.vsl-box { margin: 20px auto; width: 100%; border-radius: 12px; overflow: hidden; box-shadow: 0 10px 25px rgba(0,0,0,0.25); }
+iframe { width: 100%; height: 250px; border: none; }
+
+/* COPY */
+.copy { margin-top: 20px; font-size: 1em; }
+.copy p { margin-bottom: 12px; }
+
+/* BOTÃO FLUTUANTE */
+.buy-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #FF6A00;
+  color: white;
+  padding: 15px 25px;
+  font-size: 1.2em;
+  border-radius: 10px;
+  text-decoration: none;
+  z-index: 9999;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  transition: 0.3s;
+}
+.buy-btn:hover { background: #e05a00; }
+
+/* ANIMAÇÃO DE URGÊNCIA */
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+.urgent { animation: blink 1s infinite; }
+
+/* TESTEMUNHOS */
+.testimonials { margin: 40px 0; overflow:hidden; }
+.testimonial-wrapper { display:flex; width:300%; transition: transform 0.5s ease; }
+.testimonial { flex: 0 0 100%; background:white; padding:15px; box-shadow:0 2px 8px rgba(0,0,0,0.1); border-radius:8px; margin-bottom:15px; display:flex; align-items:center; gap:10px; }
+.testimonial img { width:50px; height:50px; border-radius:50%; object-fit:cover; }
+.testimonial p { font-size:0.95em; text-align:left; }
+
+/* FAQ */
+.faq { margin: 40px 0; text-align: left; }
+.faq h2 { color: #FF6A00; margin-bottom: 20px; }
+.faq-item { margin-bottom: 15px; }
+.faq-item h3 { cursor: pointer; background:#eee; padding:10px; border-radius:6px; }
+.faq-item p { display:none; padding:10px; background:#f9f9f9; border-left:3px solid #FF6A00; }
+
+/* MOBILE */
+@media(min-width: 900px) { iframe { height: 450px; } header h1 { font-size: 2.6em; } }
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Ansiedade Sob Controle</h1>
+  <p>Como Dominar a Mente Antes Que Ela Te Domine</p>
+</header>
+
+<div class="container">
+
+  <!-- CONTADOR -->
+  <div class="countdown" id="countdown">
+    Oferta especial termina em: <span id="timer">10:00</span>
+  </div>
+
+  <!-- VSL -->
+  <div class="vsl-box">
+    <iframe 
+      src="https://www.youtube.com/embed/fKwFmkZNadY?enablejsapi=1&rel=0" 
+      id="vslVideo"
+      title="VSL Ansiedade Sob Controle"
+      frameborder="0" 
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+      allowfullscreen>
+    </iframe>
+  </div>
+
+  <!-- Copy persuasiva -->
+  <div class="copy">
+    <p>Se a sua mente não para, se a ansiedade domina seus pensamentos e você sente que está perdendo o controle…</p>
+    <p>👉 Este vídeo explica <strong>por que isso acontece</strong> e como você pode <strong>retomar o controle da sua mente</strong> usando técnicas simples, sem remédios.</p>
+  </div>
+
+  <!-- Testemunhos -->
+  <div class="testimonials">
+    <h2>O que nossos leitores dizem</h2>
+    <div class="testimonial-wrapper">
+      <div class="testimonial">
+        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Joana M.">
+        <p>"Este eBook mudou minha vida! Aprendi a controlar minha ansiedade e agora consigo focar no que realmente importa." - <strong>Joana M.</strong></p>
+      </div>
+      <div class="testimonial">
+        <img src="https://randomuser.me/api/portraits/men/33.jpg" alt="Rafael S.">
+        <p>"Simples, direto e prático. As técnicas funcionam de verdade. Recomendo para todos que sofrem com ansiedade." - <strong>Rafael S.</strong></p>
+      </div>
+      <div class="testimonial">
+        <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Maria F.">
+        <p>"Consegui dormir melhor e reduzir crises de ansiedade graças às instruções passo a passo deste eBook." - <strong>Maria F.</strong></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- FAQ -->
+  <div class="faq">
+    <h2>Perguntas Frequentes</h2>
+    <div class="faq-item">
+      <h3>O que vou aprender com este eBook?</h3>
+      <p>Você aprenderá técnicas práticas para controlar a ansiedade, dominar seus pensamentos e melhorar sua qualidade de vida.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Preciso de algum conhecimento prévio?</h3>
+      <p>Não, o eBook é indicado para qualquer pessoa que queira reduzir a ansiedade e melhorar o controle mental.</p>
+    </div>
+    <div class="faq-item">
+      <h3>O eBook tem garantia?</h3>
+      <p>Sim, você pode solicitar reembolso através da Hotmart se não ficar satisfeito.</p>
+    </div>
+  </div>
+
+</div>
+
+<!-- Botão flutuante de compra -->
+<a class="buy-btn" href="https://pay.hotmart.com/X104342884Y" target="_blank">
+  COMPRAR AGORA
+</a>
+
+<!-- Pop-up de saída -->
+<div id="popup" class="popup">
+  <div class="popup-content">
+    <h2>⚠️ Espere!</h2>
+    <p>Você não precisa continuar sofrendo com ansiedade. Dê uma chance a si mesmo hoje.</p>
+    <button onclick="closePopup()">Continuar</button>
+  </div>
+</div>
+
+<script src="https://www.youtube.com/iframe_api"></script>
+<script>
+let player;
+function onYouTubeIframeAPIReady() {
+  player = new YT.Player('vslVideo', {
+    events: { 'onStateChange': onPlayerStateChange }
+  });
+}
+
+function onPlayerStateChange(event) {
+  if(event.data == YT.PlayerState.PLAYING){
+    let interval = setInterval(()=>{
+      let current = player.getCurrentTime();
+      let duration = player.getDuration();
+      if(current >= duration/2){
+        document.querySelector(".buy-btn").style.display="inline-block";
+        clearInterval(interval);
+      }
+    },1000);
+  }
+}
+
+/* CONTADOR REGRESSIVO */
+let totalTime = 10*60; // 10 minutos
+const timerElement = document.getElementById("timer");
+function updateCountdown(){
+  let minutes = Math.floor(totalTime/60);
+  let seconds = totalTime % 60;
+  seconds = seconds < 10 ? '0'+seconds : seconds;
+  timerElement.textContent = minutes + ":" + seconds;
+  if(totalTime <=60){
+    document.querySelector(".buy-btn").classList.add("urgent"); // botão pisca nos últimos 60s
+  }
+  if(totalTime <=0){ clearInterval(countdownInterval); }
+  totalTime--;
+}
+const countdownInterval = setInterval(updateCountdown,1000);
+updateCountdown();
+
+/* POP-UP DE SAÍDA */
+document.addEventListener("mouseleave", function(e){
+  if(e.clientY<10) document.getElementById("popup").style.display="flex";
+});
+function closePopup(){ document.getElementById("popup").style.display="none"; }
+
+/* TESTEMUNHOS */
+const wrapper = document.querySelector('.testimonial-wrapper');
+let testimonialIndex = 0;
+function showTestimonial(){
+  testimonialIndex = (testimonialIndex+1)%3;
+  wrapper.style.transform = `translateX(-${testimonialIndex*100}%)`;
+}
+setInterval(showTestimonial,5000);
+
+/* FAQ toggle */
+const faqs = document.querySelectorAll(".faq-item h3");
+faqs.forEach(faq => {
+  faq.addEventListener("click", () => {
+    const p = faq.nextElementSibling;
+    p.style.display = (p.style.display === "block") ? "none" : "block";
+  });
+});
+</script>
+
+</body>
+</html>
